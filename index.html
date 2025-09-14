@@ -781,33 +781,279 @@
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
         }
         
-        /* Mobile Responsive */
+        /* Mobile Responsive - OPTIMIZED VERSION */
         @media (max-width: 768px) {
+            /* Navigation adjustments */
+            nav {
+                padding: 15px 20px;
+            }
+            
+            .nav-links {
+                gap: 20px;
+            }
+            
+            .nav-links a {
+                font-size: 14px;
+            }
+            
+            /* Hero section mobile optimization */
+            .hero {
+                padding: 20px;
+                margin-top: 70px;
+                min-height: auto;
+            }
+            
             .hero-container {
                 grid-template-columns: 1fr;
                 text-align: center;
+                gap: 40px;
             }
             
+            .hero-content h1 {
+                font-size: 36px;
+            }
+            
+            .hero-title {
+                font-size: 20px;
+            }
+            
+            .hero-description {
+                font-size: 16px;
+                padding: 0 10px;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .btn {
+                padding: 14px 28px;
+                font-size: 15px;
+                width: 100%;
+                max-width: 280px;
+            }
+            
+            /* Profile image optimization */
             .profile-container {
-                width: 300px;
-                height: 300px;
-                margin: 0 auto;
+                width: 280px;
+                height: 280px;
+                margin: 20px auto;
             }
             
-            .stats-container {
-                grid-template-columns: repeat(2, 1fr);
+            .profile-decoration {
+                inset: -20px;
+                filter: blur(30px);
             }
             
-            .about-content {
-                grid-template-columns: 1fr;
+            .profile-img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+            
+            /* Floating orbs - smaller on mobile */
+            .orb {
+                filter: blur(30px);
+                opacity: 0.4;
+            }
+            
+            .orb-1 {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .orb-2 {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .orb-3 {
+                width: 110px;
+                height: 110px;
+            }
+            
+            /* Portfolio section mobile */
+            .portfolio {
+                padding: 80px 20px;
+            }
+            
+            .section-header {
+                margin-bottom: 50px;
+            }
+            
+            h2 {
+                font-size: 32px;
+            }
+            
+            .section-subtitle {
+                font-size: 16px;
+                padding: 0 20px;
             }
             
             .portfolio-grid {
                 grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .portfolio-item {
+                border-radius: 20px;
             }
             
             .portfolio-item.featured {
                 grid-column: span 1;
+            }
+            
+            .portfolio-thumbnail {
+                height: 200px;
+                min-height: 200px;
+            }
+            
+            .portfolio-thumbnail img {
+                object-fit: contain;
+                background: #f5f7fa;
+            }
+            
+            .portfolio-thumbnail iframe {
+                width: 100%;
+                height: 100%;
+                max-width: 100%;
+            }
+            
+            .portfolio-content {
+                padding: 20px;
+            }
+            
+            .portfolio-content h3 {
+                font-size: 16px;
+            }
+            
+            .portfolio-content p {
+                font-size: 13px;
+            }
+            
+            /* Stats section mobile */
+            .stats {
+                padding: 60px 20px;
+            }
+            
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+            
+            .stat-card {
+                padding: 20px 15px;
+            }
+            
+            .stat-number {
+                font-size: 32px;
+            }
+            
+            .stat-label {
+                font-size: 12px;
+            }
+            
+            /* About section mobile */
+            .about {
+                padding: 80px 20px;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .about-text {
+                font-size: 16px;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .skill-card {
+                padding: 25px;
+            }
+            
+            /* Contact section mobile */
+            .contact {
+                padding: 80px 20px;
+            }
+            
+            .contact h2 {
+                font-size: 32px;
+            }
+            
+            .contact-content p {
+                font-size: 18px;
+                padding: 0 10px;
+            }
+            
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-link {
+                width: 100%;
+                max-width: 280px;
+                text-align: center;
+                padding: 14px 24px;
+                font-size: 15px;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 24px;
+            }
+            
+            .nav-links {
+                gap: 15px;
+            }
+            
+            .nav-links a {
+                font-size: 13px;
+            }
+            
+            .hero-content h1 {
+                font-size: 32px;
+            }
+            
+            .hero-title {
+                font-size: 18px;
+            }
+            
+            .profile-container {
+                width: 240px;
+                height: 240px;
+            }
+            
+            h2 {
+                font-size: 28px;
+            }
+            
+            .portfolio-thumbnail {
+                height: 180px;
+                min-height: 180px;
+            }
+        }
+        
+        /* Ensure images don't get cut off */
+        @media (max-width: 768px) {
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+            
+            /* Ensure iframes are responsive */
+            .portfolio-thumbnail iframe {
+                width: 100%;
+                height: 100%;
+                max-width: 100%;
             }
         }
     </style>
